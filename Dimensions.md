@@ -41,3 +41,9 @@ This creates a simple dimension, with 3 values for the property ```'a'```; the d
  [{ key: 'a', value: 3, predicate: row => row['a'] === 3 }]]
 ``` 
 > Note: the keys and values aren't actually used in the core library, just the predicate is; key and value are preserved for your use in labelling axes when displaying results.
+
+### Derived dimensions
+If you don't know the values you expect, call to ```distinct``` will extract the set of values for a given property:
+```Typescript
+const y = pivot.dimension(pivot.distinct(data, 'b'), 'b');
+```
