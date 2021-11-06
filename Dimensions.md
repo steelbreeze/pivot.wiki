@@ -4,15 +4,9 @@ It's structure us as follows:
 
 Firstly, a Criterion is a predicate used to test a row of data (object with properties):
 ```Typescript
-/** A criterion used in the criteria of a dimension. */
 export interface Criterion<TRow extends Row> {
-	/** The key, or column name to test. */
 	key: Key;
-
-	/** The expected value. */
 	value: Value;
-
-	/** The predicate used to perform the test. */
 	predicate: Predicate<TRow>;
 }
 ```
