@@ -22,6 +22,9 @@ const cube = pivot.cube(data, { x, y });
 // Display the values of 'c' seen in the data
 console.log(pivot.map(cube, pivot.select(t => t.c)));
 ```
-
+The output of this is:
+```shell
+[ [ [ 'Row 1' ], [ 'Row 2' ], [] ], [ [ 'Row 3' ], [ 'Row 4' ], [] ] ]
+```
 ## Main concepts
 [Dimensions](Dimensions)
