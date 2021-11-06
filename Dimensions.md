@@ -25,4 +25,8 @@ export type Criteria<TRow extends Row> = Array<Criterion<TRow>>;
 ```
 This allows for more complex criteria to be built and maintaining the associated metadata.
 
-Finally, 
+Finally, the Dimension is a set of Criteria:
+```Typescript
+export type Dimension<TRow extends Row> = Array<Criteria<TRow>>;
+```
+
