@@ -10,10 +10,10 @@ const data = [
 	{ a: 2, b: 2, c: 'Row 4' }
 ];
 
-// a dimension with pre-defined values for the property 'a' in the data.
+// create a dimension with pre-defined values for the property 'a' in the data.
 const x = pivot.dimension([1, 2, 3], 'a');
 
-// a dimension with derived values for the property 'b' in the data.
+// create a dimension with derived values for the property 'b' in the data.
 const y = pivot.dimension(pivot.distinct(data, 'b'), 'b');
 
 // create a cube from the data using the x and y dimensions
