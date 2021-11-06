@@ -12,7 +12,6 @@ export interface Criterion<TRow extends Row> {
 ```
 By default, the predicate is: ```(row: TRow) => row[key] === value```, but this can be overridden if a more complex criterion is required.
 
-
 Next, Criteria is assembled as a set of Criterion, this is just a simple array:
 ```Typescript
 export type Criteria<TRow extends Row> = Array<Criterion<TRow>>;
@@ -34,6 +33,8 @@ This creates a simple dimension, with 3 values for the property ```'a'```; the d
  [{ key: 'a', value: 2, predicate: row => row['a'] === 2 }],
  [{ key: 'a', value: 3, predicate: row => row['a'] === 3 }]]
 ``` 
+During the creation of a cube, the source data will be _sliced_ based on the predicates defines in the dimension; in this case the result will be an x axis with three slices, the first where a equals 1, the second where a equals 2 and the third where a equals 3.
+
 > Note: the keys and values aren't actually used in the core library, just the predicate is; key and value are preserved for your use in labelling axes when displaying results.
 
 ### Derived dimensions
