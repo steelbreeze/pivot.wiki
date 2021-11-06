@@ -47,4 +47,4 @@ If you don't know the values you expect, call to ```distinct``` will extract the
 ```Typescript
 const y = pivot.dimension(pivot.distinct(data, 'b').sort(), 'b');
 ```
-In this example, the result are also sorted.
+In this example, the result of the call to ```distinct``` are also sorted.
