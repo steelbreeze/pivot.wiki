@@ -7,7 +7,8 @@ const data = [
 	{ a: 1, b: 1, c: 'Row 1' },
 	{ a: 2, b: 1, c: 'Row 2' },
 	{ a: 1, b: 2, c: 'Row 3' },
-	{ a: 2, b: 2, c: 'Row 4' }
+	{ a: 2, b: 2, c: 'Row 4' },
+	{ a: 2, b: 2, c: 'Row 5' }
 ];
 
 // create a dimension with pre-defined values for the property 'a' in the data.
@@ -24,7 +25,10 @@ console.log(pivot.map(cube, pivot.select(t => t.c)));
 ```
 The output of this is:
 ```shell
-[ [ [ 'Row 1' ], [ 'Row 2' ], [] ], [ [ 'Row 3' ], [ 'Row 4' ], [] ] ]
+[
+  [ [ 'Row 1' ], [ 'Row 2' ], [] ],
+  [ [ 'Row 3' ], [ 'Row 4', 'Row 5' ], [] ]
+]
 ```
 ## Main concepts
 [Dimensions](Dimensions)
