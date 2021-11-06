@@ -37,20 +37,9 @@ const x = pivot.dimension([1, 2, 3], 'a');
 This creates a simple dimension, with 3 values for the property ```'a'``; the dimension ```x``` will look like this:
 ```Typescript
 [
-	{
-		key: 'a',
-		value: 1,
-		predicate: row => row['a'] === 1
-	},
-	{
-		key: 'a',
-		value: 2,
-		predicate: row => row['a'] === 1
-	},
-	{
-		key: 'a',
-		value: 3,
-		predicate: row => row['a'] === 1
-	}
+	[{ key: 'a', value: 1, predicate: row => row['a'] === 1 }],
+	[{ key: 'a', value: 2, predicate: row => row['a'] === 2 }],
+	[{ key: 'a', value: 3, predicate: row => row['a'] === 3 }]
 ]
 ``` 
+> Note: the keys and values aren't actually used in the core library, just the predicate is; key and value are preserved for your use in labelling axes when displaying results.
