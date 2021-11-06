@@ -45,5 +45,6 @@ This creates a simple dimension, with 3 values for the property ```'a'```; the d
 ### Derived dimensions
 If you don't know the values you expect, call to ```distinct``` will extract the set of values for a given property:
 ```Typescript
-const y = pivot.dimension(pivot.distinct(data, 'b'), 'b');
+const y = pivot.dimension(pivot.distinct(data, 'b').sort(), 'b');
 ```
+In this example, the result are also sorted.
