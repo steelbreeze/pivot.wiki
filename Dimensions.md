@@ -29,4 +29,28 @@ Finally, the Dimension is a set of Criteria:
 ```Typescript
 export type Dimension<TRow extends Row> = Array<Criteria<TRow>>;
 ```
-
+## Creating dimensions
+The simplest way to create dimensions is with a set of values and the property name that you'll be checking:
+```Typescript
+const x = pivot.dimension([1, 2, 3], 'a');
+```
+This creates a simple dimension, with 3 values for the property ```'a'``; the dimension ```x``` will look like this:
+```Typescript
+[
+	{
+		key: 'a',
+		value: 1,
+		predicate: row => row['a'] === 1
+	},
+	{
+		key: 'a',
+		value: 2,
+		predicate: row => row['a'] === 1
+	},
+	{
+		key: 'a',
+		value: 3,
+		predicate: row => row['a'] === 1
+	}
+]
+``` 
