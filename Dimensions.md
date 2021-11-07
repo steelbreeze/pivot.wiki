@@ -1,6 +1,6 @@
 A dimension is a set of predicates used to slice data from a source table into subsets.
 
-It's structure us as follows:
+It's structure is built up as follows:
 
 Firstly, a Criterion is a predicate used to test a row of data (object with properties):
 ```Typescript
