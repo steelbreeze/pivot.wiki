@@ -2,7 +2,7 @@ Pivot is a minimalist library designed to summarise tabular data (an array of ob
 
 Here is a simple example:
 ```Typescript
-// a simple data set comprising 4 rows with some dimensional data
+// a simple data set comprising 5 rows with some dimensional data
 const data = [
 	{ a: 1, b: 1, c: 'Row 1' },
 	{ a: 2, b: 1, c: 'Row 2' },
