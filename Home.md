@@ -1,4 +1,4 @@
-Pivot is a minimalist library to pivot tabular data (an array of objects with properties) into a cube. This process simply slices the table firstly by the y dimension then each slice by the x dimension.
+Pivot is a minimalist library designed to summarise tabular data (an array of objects with properties) into a cube. This process simply slices the table firstly by the y dimension then each slice by the x dimension.
 
 Here is a simple example:
 ```Typescript
