@@ -30,5 +30,6 @@ The output of this is:
   [ [ 'Row 3' ], [ 'Row 4', 'Row 5' ], [] ]
 ]
 ```
+From this output, we see that 'Row 1' and 'Row 2' both have a value for 'b' of 1 with the others having 2. This shows the _slice_ by the y dimension. The same stands for the x dimension, with 'Row 1' and 'Row 3' both having a value for 'a' of 1.
 ## Main concepts
 [Dimensions](Dimensions)
