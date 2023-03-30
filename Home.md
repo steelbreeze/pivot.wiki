@@ -31,7 +31,8 @@ const cube = pivot(data, x, y);
 // Display the values of 'c' seen in the data
 console.log(map(cube, records => records.map(t => t.c)));```
 The output of this is:
-```shell
+
+```
 [
   [ [ 'Row 1' ], [ 'Row 2' ], [] ],
   [ [ 'Row 3' ], [ 'Row 4', 'Row 5' ], [] ]
